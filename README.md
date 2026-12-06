@@ -5,6 +5,8 @@ Navier–Stokes stable-fluids solver on the GPU with WebGL2: drag the pointer an
 the liquid parts, swirls and slowly settles. Ships with a framework-agnostic
 core and an optional React wrapper.
 
+**[Documentation and live demo](https://therebelrobot.github.io/fluidscape/)**
+
 - **No runtime dependencies.** Just WebGL2 and a handful of shaders.
 - **Actually fluid** — advection, pressure projection and vorticity confinement, not a particle trick.
 - **Mouse and touch** — velocity follows pointer direction and speed; multi-touch works.
@@ -155,6 +157,8 @@ npm run dev          # Vite demo at http://127.0.0.1:5173
 npm run check        # typecheck, unit tests, library build
 npm run build        # ESM + CJS + declarations in dist/
 npm run build:demo   # static demo in demo-dist/
+npm run dev:docs     # docs site at http://127.0.0.1:5174
+npm run build:docs   # static docs in docs-dist/
 ```
 
 ## License

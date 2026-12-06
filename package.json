@@ -43,7 +43,9 @@
     "test": "node --test src/*.test.ts",
     "check": "npm run typecheck && npm test && npm run build",
     "dev": "vite",
-    "build:demo": "vite build"
+    "build:demo": "vite build",
+    "dev:docs": "vite --config vite.docs.config.ts",
+    "build:docs": "vite build --config vite.docs.config.ts"
   },
   "peerDependencies": {
     "react": ">=18"
